@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İşletme Sitesi Şablonları — Canlı Demolar</title>
+<meta name="description" content="Küçük işletmeler için hazır web sitesi şablonları. Aynı gün yayına alınabilen, mobil uyumlu, tek sayfalık tanıtım siteleri.">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--bg:#0c0d10;--kart:#15171c;--cizgi:#262a33;--metin:#e9eaee;--soluk:#9aa0ad;--vurgu:#d8b26a}
+  body{background:var(--bg);color:var(--metin);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;
+       -webkit-font-smoothing:antialiased}
+  .sar{max-width:1040px;margin:0 auto;padding:clamp(48px,9vw,110px) 24px 72px}
+  .etiket{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--vurgu)}
+  h1{font-size:clamp(30px,5.2vw,52px);line-height:1.12;font-weight:650;margin:18px 0 16px;letter-spacing:-.02em}
+  .ust p{color:var(--soluk);max-width:60ch;font-size:clamp(15px,1.6vw,18px)}
+  .izgara{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));margin:52px 0 0}
+  .kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;padding:26px 24px 24px;
+        display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit;
+        transition:transform .22s ease,border-color .22s ease}
+  .kart:hover,.kart:focus-visible{transform:translateY(-4px);border-color:var(--vurgu);outline:none}
+  .kart .tur{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--vurgu)}
+  .kart h2{font-size:21px;font-weight:600;letter-spacing:-.01em}
+  .kart p{color:var(--soluk);font-size:14.5px;flex:1}
+  .kart .git{font-size:14px;color:var(--metin);opacity:.85}
+  .alt{margin-top:56px;padding-top:26px;border-top:1px solid var(--cizgi);color:var(--soluk);font-size:14px}
+  .alt a{color:var(--metin)}
+  .not{margin-top:10px;font-size:13px;opacity:.72}
+  @media (prefers-reduced-motion:reduce){.kart{transition:none}}
+</style>
+</head>
+<body>
+<main class="sar">
+  <div class="ust">
+    <span class="etiket">Canlı demolar</span>
+    <h1>İşletme sitesi şablonları</h1>
+    <p>Küçük işletmeler için tek sayfalık tanıtım siteleri: mobil uyumlu, hızlı, arama/WhatsApp/yol tarifi
+    butonlarıyla. Aşağıdaki üç demo örnek içeriklerle hazırlanmıştır — kendi işletmeniz için adı, renkleri,
+    fotoğrafları ve metinleri değiştirilerek aynı gün yayına alınır.</p>
+  </div>
+
+  <div class="izgara">
+    <a class="kart" href="./lezzet-duragi/">
+      <span class="tur">Restoran · imza</span>
+      <h2>Lezzet Durağı</h2>
+      <p>Menü vitrini, çalışma saatleri, rezervasyon çağrısı ve yorum bölümüyle klasik-şık düzen.</p>
+      <span class="git">Demoyu aç →</span>
+    </a>
+    <a class="kart" href="./ayna-kuafor/">
+      <span class="tur">Kuaför · zarif</span>
+      <h2>Ayna Kuaför</h2>
+      <p>Randevu odaklı, sakin tipografili tasarım; hizmet listesi ve galeri bölümüyle.</p>
+      <span class="git">Demoyu aç →</span>
+    </a>
+    <a class="kart" href="./nar-dis-klinigi/">
+      <span class="tur">Sağlık · neon</span>
+      <h2>Nar Diş Kliniği</h2>
+      <p>Güven veren koyu tema, hizmet kartları, sık sorulanlar ve hızlı iletişim şeridi.</p>
+      <span class="git">Demoyu aç →</span>
+    </a>
+  </div>
+
+  <footer class="alt">
+    Tasarım ve geliştirme: <a href="https://www.maksutcakmaktas.com" target="_blank" rel="noopener">Muhammed Maksut Çakmaktaş</a>
+    <div class="not">Demolardaki işletme adları, telefon ve adres bilgileri örnektir; gerçek bir işletmeye ait değildir.</div>
+  </footer>
+</main>
+</body>
+</html>
